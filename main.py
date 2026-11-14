@@ -1,0 +1,46 @@
+taches = []
+
+while True:
+    print("gestion des taches")
+    print("1. Ajouter une tache")
+    print("2. Afficher les taches")
+    print("3. Rechercher une tache")
+    print("0. Quitter")
+
+    choix = input("Votre choix : ")
+
+    if choix == "1":
+        titre = input("Titre de la tache : ")
+
+        if titre.strip() == "":
+            print("Erreur : le titre ne peut pas etre vide.")
+        else:
+            taches.append(titre)
+            print("Tache ajoutae avec succes.")
+
+    elif choix == "2":
+        if len(taches) == 0:
+            print("La liste des taches est vide.")
+        else:
+            print("Liste des taches :")
+            for i, tache in enumerate(taches, 1):
+                print(f"{i}. {tache}")
+
+    elif choix == "3":
+        recherche = input("Entrer un mot-cle : ")
+        trouve = False
+
+        for tache in taches:
+            if recherche.lower() in tache.lower():
+                print(f"Tache trouvee : {tache}")
+                trouve = True
+
+        if not trouve:
+            print("Aucune tache trouve.")
+
+    elif choix == "0":
+        print("Fermeture du programme.")
+        break
+
+    else:
+        print("Erreur : choix invalide.")
