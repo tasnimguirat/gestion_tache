@@ -15,7 +15,7 @@ while True:
         if titre.strip() == "":
             print("Erreur : le titre ne peut pas etre vide.")
         else:
-            taches.append(titre)
+            taches.append(titre.strip())
             print("Tache ajoutae avec succes.")
 
     elif choix == "2":
