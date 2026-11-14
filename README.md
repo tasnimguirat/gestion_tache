@@ -49,3 +49,5 @@ GitHub
 Visual Studio Code
 ## Auteur
 Tasnim Guirat
+## Version
+Version 1.1
