@@ -47,3 +47,5 @@ Git
 GitHub
 
 Visual Studio Code
+## Auteur
+Tasnim Guirat
