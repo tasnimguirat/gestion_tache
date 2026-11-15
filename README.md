@@ -1,10 +1,10 @@
-Gestion des tâches
+## app Gestion des tâches
 
-Description
+## Description
 
 Cette application Python permet de gérer les tâches quotidiennes dans une interface texte (console).
 
-Fonctionnalités
+## Fonctionnalités
 
 Ajouter une tâche.
 
@@ -28,7 +28,7 @@ Ajout des fonctionnalités principales.
 
 Test et correction du programme.
 
-Méthode d'exécution
+## Méthode d'exécution
 
 Ouvrir le projet dans Visual Studio Code.
 
